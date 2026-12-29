@@ -1,6 +1,6 @@
 {
   "name": "@chaibuilder/skills",
-  "version": "0.1.0",
+  "version": "0.5.0",
   "description": "Agent skills for ChaiBuilder projects (Next.js + Payload CMS, powered by chaipro).",
   "license": "MIT",
   "keywords": [
